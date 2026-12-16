@@ -43,4 +43,4 @@ node server.js
 
 ---
 
-Desenvolvido por **[Bruno Pansani](https://github.com/brunopansani-dev)** · [Portfólio](https://portfolio-seven-gilt-50.vercel.app)
+Desenvolvido por **[Bruno Pansani](https://github.com/brunopansani-dev)**
