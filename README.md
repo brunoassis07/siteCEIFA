@@ -7,13 +7,18 @@ Reúne as principais informações da igreja em um só lugar para membros e visi
 
 ## ✨ Seções
 
-- **Início** com mensagem de boas-vindas
-- **Sobre a CEIFA**: história e propósito da igreja
-- **Programações**: cultos e eventos
-- **Células**: grupos nas casas
-- **Encontre-nos**: localização
-- **Vamos nos conectar**: contato e redes sociais
-- Layout **responsivo**
+- **Início** com o cartão "Próximo encontro", calculado pela programação (e avisa no domingo de Santa Ceia)
+- **Quem somos** e **liderança pastoral**
+- **Programação** da semana, com o dia de hoje em destaque
+- **Células** com filtro por dia e rota no Google Maps
+- **Planeje sua visita**: dicas para quem vem pela primeira vez, mapa e "Como chegar"
+- **Contato** e redes sociais
+- Layout **responsivo** e acessível
+
+## ✏️ Como editar
+
+Programação, células, endereço, pastores e Instagram ficam em `scr/conteudo.js`.
+O passo a passo está em [scr/LEIA-ME.md](scr/LEIA-ME.md).
 
 ## 🛠️ Tecnologias
 
@@ -27,9 +32,11 @@ Reúne as principais informações da igreja em um só lugar para membros e visi
 ```
 scr/
 ├── index.html
-├── styles.css
-├── script.js
-├── site.js
+├── conteudo.js  # programação, células e contatos (edite aqui)
+├── styles.css   # visual (cores no topo, em :root)
+├── script.js    # funcionamento
+├── img/         # logo e fotos dos pastores
+├── LEIA-ME.md   # guia de edição
 └── server.js    # servidor local em Node.js
 ```
 
